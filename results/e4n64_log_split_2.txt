@@ -1,0 +1,17 @@
+/Users/msriram/Desktop/Projects/Spatial FI-reg/main/fisherot/grid.py:61: RuntimeWarning: divide by zero encountered in log
+  lr = np.log(rho)
+/Users/msriram/Desktop/Projects/Spatial FI-reg/main/fisherot/grid.py:62: RuntimeWarning: invalid value encountered in subtract
+  return (lr[..., self.ei] - lr[..., self.ej]) / self.h
+split_2 ot l1 0.2740
+split_2 fisher beta 0.01 conv True l1 0.4399 path 809s
+split_2 fisher beta 0.003 conv True l1 0.3110 path 809s
+split_2 fisher beta 0.001 conv True l1 0.2796 path 809s
+split_2 charb10 beta 0.01 conv True l1 0.4106 path 892s
+split_2 charb10 beta 0.003 conv True l1 0.2778 path 892s
+split_2 charb10 beta 0.001 conv True l1 0.2708 path 892s
+split_2 fiw_oracle beta 0.01 conv True l1 0.3235 path 820s
+split_2 fiw_oracle beta 0.003 conv True l1 0.2578 path 820s
+split_2 fiw_oracle beta 0.001 conv True l1 0.2646 path 820s
+split_2 fiw_2pass beta 0.01 conv True l1 0.3989
+split_2 fiw_2pass beta 0.003 conv True l1 0.2692
+split_2 fiw_2pass beta 0.001 conv True l1 0.2704

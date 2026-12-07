@@ -1,0 +1,7 @@
+fiw0.1 N=512 T=256 beta=1.0e-02 conv=True it=4 bias=6.084e-03 reg=5.076e+01 width=0.0214
+fiw0.1 N=512 T=256 beta=5.0e-03 conv=True it=4 bias=1.921e-03 reg=6.380e+01 width=0.0161
+fiw0.1 N=512 T=256 beta=2.0e-03 conv=True it=2 bias=4.237e-04 reg=8.604e+01 width=0.0124
+fiw0.1 N=512 T=256 beta=1.0e-03 conv=True it=2 bias=1.415e-04 reg=1.082e+02 width=0.0112
+fiw0.1 N=512 T=256 beta=5.0e-04 conv=True it=2 bias=5.134e-05 reg=1.432e+02 width=0.0116
+fiw0.1 N=512 T=256 beta=2.0e-04 conv=True it=2 bias=1.571e-05 reg=2.276e+02 width=0.0139
+fiw0.1 N=512 T=256 beta=1.0e-04 conv=True it=2 bias=7.945e-06 reg=3.087e+02 width=0.0157

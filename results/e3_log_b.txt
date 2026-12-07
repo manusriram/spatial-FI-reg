@@ -1,0 +1,6 @@
+pm0.2 smooth J_phi=0.1324462650 outer 64 width 0.0434
+pm0.2 sharp J_phi=0.1324462632 outer 144 width 0.0434
+pm0.2 L1 between limits 2.472e-04 uncorrected J 0.1324465027
+pm0.35 smooth J_phi=0.1325402334 outer 15 width 0.0542
+pm0.35 sharp J_phi=0.1325402334 outer 20 width 0.0542
+pm0.35 L1 between limits 5.684e-06 uncorrected J 0.1325403514

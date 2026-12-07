@@ -1,0 +1,13 @@
+mnist_clean ot l1 0.0000
+mnist_clean fisher beta 0.01 conv True l1 0.4675
+mnist_clean fisher beta 0.003 conv True l1 0.2594
+mnist_clean fisher beta 0.001 conv True l1 0.1701
+mnist_clean charb10 beta 0.01 conv True l1 0.4152
+mnist_clean charb10 beta 0.003 conv True l1 0.2048
+mnist_clean charb10 beta 0.001 conv True l1 0.1492
+mnist_clean fiw_oracle beta 0.01 conv True l1 0.2449
+mnist_clean fiw_oracle beta 0.003 conv True l1 0.1414
+mnist_clean fiw_oracle beta 0.001 conv True l1 0.1350
+mnist_clean fiw_2pass beta 0.01 conv True l1 0.3959
+mnist_clean fiw_2pass beta 0.003 conv True l1 0.1848
+mnist_clean fiw_2pass beta 0.001 conv True l1 0.1474

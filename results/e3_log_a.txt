@@ -1,0 +1,9 @@
+charb smooth J_phi=0.1324900631 outer 46 width 0.0341
+charb sharp J_phi=0.1324900631 outer 67 width 0.0341
+charb L1 between limits 1.023e-06 uncorrected J 0.1324955102
+pm0.02 smooth J_phi=0.1322827532 outer 133 width 0.0217
+pm0.02 sharp J_phi=0.1322827760 outer 286 width 0.0198
+pm0.02 L1 between limits 1.683e-03 uncorrected J 0.1322831707
+pm0.1 smooth J_phi=0.1323683088 outer 95 width 0.0329
+pm0.1 sharp J_phi=0.1323683069 outer 145 width 0.0329
+pm0.1 L1 between limits 2.671e-04 uncorrected J 0.1323686774

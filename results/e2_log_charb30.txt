@@ -1,0 +1,7 @@
+charb30 N=512 T=256 beta=1.0e-02 conv=True it=18 bias=6.937e-03 reg=5.771e+01 width=0.1757
+charb30 N=512 T=256 beta=5.0e-03 conv=True it=11 bias=2.194e-03 reg=7.287e+01 width=0.1197
+charb30 N=512 T=256 beta=2.0e-03 conv=True it=3 bias=4.783e-04 reg=9.943e+01 width=0.0707
+charb30 N=512 T=256 beta=1.0e-03 conv=True it=3 bias=1.507e-04 reg=1.258e+02 width=0.0423
+charb30 N=512 T=256 beta=5.0e-04 conv=True it=2 bias=4.782e-05 reg=1.548e+02 width=0.0243
+charb30 N=512 T=256 beta=2.0e-04 conv=True it=3 bias=1.267e-05 reg=1.891e+02 width=0.0172
+charb30 N=512 T=256 beta=1.0e-04 conv=True it=3 bias=6.701e-06 reg=2.156e+02 width=0.0162

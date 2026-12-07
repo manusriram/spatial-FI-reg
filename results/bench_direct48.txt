@@ -1,0 +1,19 @@
+{"N": 48, "T": 24, "solver": "direct", "time": 391.8354868888855, "newton": 40, "J": 0.15150370706716898, "conv": true, "resid": 1.2849015661335942e-09, "stats": {}, "stage_its": [11, 4, 5, 6, 5, 4, 3, 2]}
+      392.06 real       387.63 user         3.40 sys
+          3625435136  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              835460  page reclaims
+                  12  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+               68979  involuntary context switches
+       2690627645856  instructions retired
+       1296712244435  cycles elapsed
+          3610840256  peak memory footprint

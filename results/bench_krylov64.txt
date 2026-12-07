@@ -1,0 +1,19 @@
+{"N": 64, "T": 32, "solver": "krylov", "time": 600.6239531040192, "newton": 52, "J": 0.14427751844036113, "conv": true, "resid": 5.6769104972431705e-09, "stats": {"factorizations": 14, "factor_time": 333.7385275840643, "krylov_time": 258.9706789960619, "solves": 60, "gmres_iterations": 2264, "fallbacks": 0}, "stage_its": [20, 4, 5, 8, 5, 4, 4, 2]}
+      600.94 real       588.68 user        11.13 sys
+          7973814272  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             4511475  page reclaims
+                 247  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   6  voluntary context switches
+              156459  involuntary context switches
+       7412948156545  instructions retired
+       2138702946269  cycles elapsed
+          9545047504  peak memory footprint

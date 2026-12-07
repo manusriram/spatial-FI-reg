@@ -1,0 +1,43 @@
+{"N": 48, "T": 24, "solver": "krylov", "time": 122.368155002594, "newton": 40, "J": 0.15150370706782298, "conv": true, "resid": 1.0757528201565947e-09, "stats": {"factorizations": 9, "factor_time": 46.58231720799813, "krylov_time": 73.27108474919805, "solves": 48, "gmres_iterations": 1831, "fallbacks": 0}, "stage_its": [11, 4, 5, 6, 5, 4, 3, 2]}
+      122.57 real       121.06 user         1.40 sys
+          3081961472  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              307321  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               60738  involuntary context switches
+       1541218751076  instructions retired
+        421776847131  cycles elapsed
+          3102280656  peak memory footprint
+Traceback (most recent call last):
+  File "/private/tmp/claude-502/-Users-msriram-Desktop-Projects-Spatial-FI-reg/4faeb830-c30c-4ee3-9ad1-fe6bc3b63b91/scratchpad/bench_path.py", line 3, in <module>
+    from fisherot import *
+  File "/Users/msriram/Desktop/Projects/Spatial FI-reg/main/fisherot/__init__.py", line 2, in <module>
+    from .regularizers import Fisher, Charbonnier, PeronaMalik, eps_star, make_profile, discrete_convexity_margin
+ImportError: cannot import name 'make_profile' from 'fisherot.regularizers' (/Users/msriram/Desktop/Projects/Spatial FI-reg/main/fisherot/regularizers.py)
+        0.19 real         0.12 user         0.03 sys
+            51036160  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6097  page reclaims
+                  11  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 282  voluntary context switches
+                 140  involuntary context switches
+          1331056880  instructions retired
+           569065980  cycles elapsed
+            35586672  peak memory footprint

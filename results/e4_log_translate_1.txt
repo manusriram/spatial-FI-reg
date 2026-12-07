@@ -1,0 +1,15 @@
+/Users/msriram/Desktop/Projects/Spatial FI-reg/main/fisherot/grid.py:66: RuntimeWarning: divide by zero encountered in log
+  lr = np.log(rho)
+translate_1 ot l1 0.2859
+translate_1 fisher beta 0.01 conv True l1 0.3738
+translate_1 fisher beta 0.003 conv True l1 0.3077
+translate_1 fisher beta 0.001 conv True l1 0.3321
+translate_1 charb10 beta 0.01 conv True l1 0.3412
+translate_1 charb10 beta 0.003 conv True l1 0.3005
+translate_1 charb10 beta 0.001 conv True l1 0.3499
+translate_1 fiw_oracle beta 0.01 conv True l1 0.2740
+translate_1 fiw_oracle beta 0.003 conv True l1 0.2795
+translate_1 fiw_oracle beta 0.001 conv True l1 0.3344
+translate_1 fiw_2pass beta 0.01 conv True l1 0.3248
+translate_1 fiw_2pass beta 0.003 conv True l1 0.2978
+translate_1 fiw_2pass beta 0.001 conv True l1 0.3576

@@ -1,0 +1,7 @@
+fisher N=512 T=256 beta=1.0e-02 conv=True it=4 bias=7.914e-03 reg=6.261e+01 width=0.1787
+fisher N=512 T=256 beta=5.0e-03 conv=True it=4 bias=2.668e-03 reg=8.316e+01 width=0.1247
+fisher N=512 T=256 beta=2.0e-03 conv=True it=3 bias=6.484e-04 reg=1.234e+02 width=0.0796
+fisher N=512 T=256 beta=1.0e-03 conv=True it=2 bias=2.291e-04 reg=1.697e+02 width=0.0565
+fisher N=512 T=256 beta=5.0e-04 conv=True it=2 bias=8.290e-05 reg=2.406e+02 width=0.0400
+fisher N=512 T=256 beta=2.0e-04 conv=True it=3 bias=2.303e-05 reg=3.761e+02 width=0.0256
+fisher N=512 T=256 beta=1.0e-04 conv=True it=2 bias=1.029e-05 reg=5.031e+02 width=0.0197

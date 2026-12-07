@@ -1,0 +1,4 @@
+charb10 N=64 T=32 beta=2.0e-03 conv=True it=2 bias=5.118e-04 reg=5.941e+01 width=0.0696
+charb10 N=128 T=64 beta=2.0e-03 conv=True it=2 bias=3.365e-04 reg=6.153e+01 width=0.0463
+charb10 N=256 T=128 beta=2.0e-03 conv=True it=2 bias=2.873e-04 reg=6.195e+01 width=0.0341
+charb10 N=512 T=256 beta=2.0e-03 conv=True it=3 bias=2.725e-04 reg=6.186e+01 width=0.0253

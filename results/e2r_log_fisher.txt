@@ -1,0 +1,4 @@
+fisher N=64 T=32 beta=2.0e-03 conv=True it=2 bias=7.499e-04 reg=1.041e+02 width=0.0855
+fisher N=128 T=64 beta=2.0e-03 conv=True it=2 bias=6.490e-04 reg=1.155e+02 width=0.0798
+fisher N=256 T=128 beta=2.0e-03 conv=True it=2 bias=6.410e-04 reg=1.205e+02 width=0.0796
+fisher N=512 T=256 beta=2.0e-03 conv=True it=3 bias=6.484e-04 reg=1.234e+02 width=0.0796

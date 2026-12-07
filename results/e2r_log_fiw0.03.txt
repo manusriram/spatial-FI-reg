@@ -1,0 +1,4 @@
+fiw0.03 N=64 T=32 beta=2.0e-03 conv=True it=2 bias=4.260e-04 reg=3.288e+01 width=0.0543
+fiw0.03 N=128 T=64 beta=2.0e-03 conv=True it=2 bias=2.676e-04 reg=3.334e+01 width=0.0250
+fiw0.03 N=256 T=128 beta=2.0e-03 conv=True it=2 bias=2.382e-04 reg=3.815e+01 width=0.0126
+fiw0.03 N=512 T=256 beta=2.0e-03 conv=True it=2 bias=2.702e-04 reg=5.246e+01 width=0.0070
