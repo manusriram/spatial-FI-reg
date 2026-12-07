@@ -1,0 +1,45 @@
+{
+ "records": [
+  {
+   "converged": true,
+   "iterations": 3,
+   "decrement": -5.324352464135248e-14,
+   "objective": 0.13384715697087282,
+   "kinetic": 0.1335997350867985,
+   "reg": 61.85547101857637,
+   "linear": 0.0,
+   "residual": 3.1330858567539966e-09,
+   "min_density": 0.10649599481457507,
+   "runtime": 9.266466917004436,
+   "message": "decrement",
+   "N": 512,
+   "d": 1,
+   "T": 256,
+   "beta": 0.002,
+   "profile": {
+    "name": "charbonnier",
+    "kappa": 10.0
+   },
+   "weighted": false,
+   "method": "charb10",
+   "W2": 0.13357469746941833,
+   "bias": 0.0002724595014544917,
+   "kinetic_excess": 2.5037617380180288e-05,
+   "width": 0.025334307135213417,
+   "width_10_90": 0.04706271271845114,
+   "kappa": 10.0
+  }
+ ],
+ "env": {
+  "python": "3.14.2",
+  "numpy": "2.4.1",
+  "scipy": "1.17.0",
+  "pot": "0.9.6.post1",
+  "machine": "arm64",
+  "system": "Darwin",
+  "time": "2026-11-28 23:20:26"
+ },
+ "N": 512,
+ "T": 256,
+ "pedestal": 0.05
+}

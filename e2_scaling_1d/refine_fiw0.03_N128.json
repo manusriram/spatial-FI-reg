@@ -1,0 +1,47 @@
+{
+ "records": [
+  {
+   "converged": true,
+   "iterations": 2,
+   "decrement": 8.920628401904552e-15,
+   "objective": 0.1324703591303685,
+   "kinetic": 0.13233697925337048,
+   "reg": 33.34496924950227,
+   "linear": 0.0,
+   "residual": 8.747718336103629e-11,
+   "min_density": 0.10937961136503371,
+   "runtime": 0.12089950000518002,
+   "message": "decrement",
+   "N": 128,
+   "d": 1,
+   "T": 64,
+   "beta": 0.002,
+   "profile": {
+    "name": "fisher"
+   },
+   "weighted": true,
+   "method": "fiw0.03",
+   "W2": 0.1322027647350562,
+   "bias": 0.0002675943953122928,
+   "kinetic_excess": 0.000134214518314274,
+   "width": 0.025020826880094417,
+   "width_10_90": 0.049743916900676144,
+   "eps": 0.03,
+   "kappa_w": 10.0,
+   "mean_weight": 0.9567271154220383,
+   "min_weight": 0.03
+  }
+ ],
+ "env": {
+  "python": "3.14.2",
+  "numpy": "2.4.1",
+  "scipy": "1.17.0",
+  "pot": "0.9.6.post1",
+  "machine": "arm64",
+  "system": "Darwin",
+  "time": "2026-11-28 23:05:55"
+ },
+ "N": 128,
+ "T": 64,
+ "pedestal": 0.05
+}
