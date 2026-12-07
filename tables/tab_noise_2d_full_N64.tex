@@ -1,0 +1,33 @@
+\begin{tabular}{llrrrr}
+\toprule
+problem & method & $\beta$ & $W_2$ to clean exact OT & $L^1$ to clean exact OT & $L^1$(noisy, clean) \\
+\midrule
+translate & exact OT ($\beta=0$) & 0 & $0.0193\pm0.0017$ & $0.314\pm0.009$ & $0.356\pm0.008$ \\
+translate & Fisher & 0.001 & $0.0200\pm0.0016$ & $0.289\pm0.001$ & $0.097\pm0.006$ \\
+translate & Fisher & 0.003 & $0.0207\pm0.0015$ & $0.316\pm0.001$ & $0.082\pm0.008$ \\
+translate & Fisher & 0.01 & $0.0281\pm0.0011$ & $0.416\pm0.002$ & $0.069\pm0.009$ \\
+translate & Charbonnier $\kappa=10$ & 0.001 & $0.0200\pm0.0016$ & $0.285\pm0.001$ & $0.102\pm0.005$ \\
+translate & Charbonnier $\kappa=10$ & 0.003 & $0.0202\pm0.0015$ & $0.285\pm0.001$ & $0.084\pm0.007$ \\
+translate & Charbonnier $\kappa=10$ & 0.01 & $0.0257\pm0.0012$ & $0.381\pm0.002$ & $0.073\pm0.008$ \\
+translate & oracle FIW & 0.001 & $0.0200\pm0.0016$ & $0.280\pm0.001$ & $0.107\pm0.005$ \\
+translate & oracle FIW & 0.003 & $0.0199\pm0.0016$ & $0.268\pm0.001$ & $0.088\pm0.007$ \\
+translate & oracle FIW & 0.01 & $0.0217\pm0.0013$ & $0.317\pm0.002$ & $0.077\pm0.008$ \\
+translate & two-pass FIW & 0.001 & $0.0200\pm0.0016$ & $0.286\pm0.001$ & $0.104\pm0.005$ \\
+translate & two-pass FIW & 0.003 & $0.0200\pm0.0016$ & $0.276\pm0.001$ & $0.086\pm0.007$ \\
+translate & two-pass FIW & 0.01 & $0.0243\pm0.0012$ & $0.369\pm0.002$ & $0.076\pm0.008$ \\
+\midrule
+split & exact OT ($\beta=0$) & 0 & $0.0143\pm0.0011$ & $0.279\pm0.008$ & $0.320\pm0.006$ \\
+split & Fisher & 0.001 & $0.0153\pm0.0010$ & $0.279\pm0.001$ & $0.073\pm0.004$ \\
+split & Fisher & 0.003 & $0.0163\pm0.0009$ & $0.310\pm0.001$ & $0.057\pm0.005$ \\
+split & Fisher & 0.01 & $0.0257\pm0.0006$ & $0.439\pm0.001$ & $0.044\pm0.006$ \\
+split & Charbonnier $\kappa=10$ & 0.001 & $0.0152\pm0.0010$ & $0.271\pm0.001$ & $0.078\pm0.003$ \\
+split & Charbonnier $\kappa=10$ & 0.003 & $0.0155\pm0.0010$ & $0.277\pm0.001$ & $0.061\pm0.004$ \\
+split & Charbonnier $\kappa=10$ & 0.01 & $0.0236\pm0.0006$ & $0.409\pm0.001$ & $0.047\pm0.006$ \\
+split & oracle FIW & 0.001 & $0.0151\pm0.0010$ & $0.265\pm0.001$ & $0.083\pm0.003$ \\
+split & oracle FIW & 0.003 & $0.0151\pm0.0010$ & $0.257\pm0.001$ & $0.065\pm0.004$ \\
+split & oracle FIW & 0.01 & $0.0182\pm0.0008$ & $0.322\pm0.002$ & $0.052\pm0.005$ \\
+split & two-pass FIW & 0.001 & $0.0151\pm0.0010$ & $0.271\pm0.001$ & $0.080\pm0.003$ \\
+split & two-pass FIW & 0.003 & $0.0152\pm0.0010$ & $0.268\pm0.001$ & $0.063\pm0.004$ \\
+split & two-pass FIW & 0.01 & $0.0225\pm0.0007$ & $0.398\pm0.001$ & $0.049\pm0.006$ \\
+\bottomrule
+\end{tabular}
