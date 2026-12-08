@@ -9,12 +9,12 @@ translate & Fisher & 0.001 & 0.0155 & 0.2621 & 0.518 & 75 \\
 translate & Charbonnier $\kappa=10$ & 0.01 & 0.0201 & 0.3077 & 0.368 & 65 \\
 translate & Charbonnier $\kappa=10$ & 0.003 & 0.0154 & 0.2589 & 0.464 & 65 \\
 translate & Charbonnier $\kappa=10$ & 0.001 & 0.0155 & 0.2613 & 0.533 & 65 \\
-translate & oracle FIW & 0.01 & 0.0167 & 0.2338 & 0.383 & 73 \\
-translate & oracle FIW & 0.003 & 0.0145 & 0.2341 & 0.464 & 73 \\
-translate & oracle FIW & 0.001 & 0.0154 & 0.2562 & 0.543 & 73 \\
-translate & two-pass FIW & 0.01 & 0.0186 & 0.2917 & 0.372 & 5 \\
-translate & two-pass FIW & 0.003 & 0.0152 & 0.2527 & 0.466 & 5 \\
-translate & two-pass FIW & 0.001 & 0.0156 & 0.2614 & 0.541 & 6 \\
+translate & FIW$_{\mathrm{OT}}$ & 0.01 & 0.0167 & 0.2338 & 0.383 & 73 \\
+translate & FIW$_{\mathrm{OT}}$ & 0.003 & 0.0145 & 0.2341 & 0.464 & 73 \\
+translate & FIW$_{\mathrm{OT}}$ & 0.001 & 0.0154 & 0.2562 & 0.543 & 73 \\
+translate & FIW$_{\mathrm{F}}$ & 0.01 & 0.0186 & 0.2917 & 0.372 & 5 \\
+translate & FIW$_{\mathrm{F}}$ & 0.003 & 0.0152 & 0.2527 & 0.466 & 5 \\
+translate & FIW$_{\mathrm{F}}$ & 0.001 & 0.0156 & 0.2614 & 0.541 & 6 \\
 \midrule
 split & exact OT ($\beta=0$) & 0 & 0.0000 & 0.0000 & 1.000 & 0 \\
 split & Fisher & 0.01 & 0.0239 & 0.3989 & 0.293 & 70 \\
@@ -23,12 +23,12 @@ split & Fisher & 0.001 & 0.0153 & 0.2742 & 0.526 & 70 \\
 split & Charbonnier $\kappa=10$ & 0.01 & 0.0219 & 0.3675 & 0.308 & 67 \\
 split & Charbonnier $\kappa=10$ & 0.003 & 0.0153 & 0.2717 & 0.452 & 67 \\
 split & Charbonnier $\kappa=10$ & 0.001 & 0.0154 & 0.2740 & 0.545 & 67 \\
-split & oracle FIW & 0.01 & 0.0176 & 0.2746 & 0.360 & 69 \\
-split & oracle FIW & 0.003 & 0.0144 & 0.2472 & 0.461 & 69 \\
-split & oracle FIW & 0.001 & 0.0152 & 0.2690 & 0.557 & 69 \\
-split & two-pass FIW & 0.01 & 0.0207 & 0.3515 & 0.318 & 7 \\
-split & two-pass FIW & 0.003 & 0.0150 & 0.2671 & 0.463 & 4 \\
-split & two-pass FIW & 0.001 & 0.0154 & 0.2749 & 0.556 & 6 \\
+split & FIW$_{\mathrm{OT}}$ & 0.01 & 0.0176 & 0.2746 & 0.360 & 69 \\
+split & FIW$_{\mathrm{OT}}$ & 0.003 & 0.0144 & 0.2472 & 0.461 & 69 \\
+split & FIW$_{\mathrm{OT}}$ & 0.001 & 0.0152 & 0.2690 & 0.557 & 69 \\
+split & FIW$_{\mathrm{F}}$ & 0.01 & 0.0207 & 0.3515 & 0.318 & 7 \\
+split & FIW$_{\mathrm{F}}$ & 0.003 & 0.0150 & 0.2671 & 0.463 & 4 \\
+split & FIW$_{\mathrm{F}}$ & 0.001 & 0.0154 & 0.2749 & 0.556 & 6 \\
 \midrule
 mnist & exact OT ($\beta=0$) & 0 & 0.0000 & 0.0000 & 1.000 & 0 \\
 mnist & Fisher & 0.01 & 0.0277 & 0.4675 & 0.315 & 71 \\
@@ -37,11 +37,11 @@ mnist & Fisher & 0.001 & 0.0109 & 0.1701 & 0.634 & 71 \\
 mnist & Charbonnier $\kappa=10$ & 0.01 & 0.0242 & 0.4152 & 0.328 & 77 \\
 mnist & Charbonnier $\kappa=10$ & 0.003 & 0.0128 & 0.2048 & 0.521 & 77 \\
 mnist & Charbonnier $\kappa=10$ & 0.001 & 0.0101 & 0.1492 & 0.651 & 77 \\
-mnist & oracle FIW & 0.01 & 0.0171 & 0.2449 & 0.442 & 70 \\
-mnist & oracle FIW & 0.003 & 0.0103 & 0.1414 & 0.575 & 70 \\
-mnist & oracle FIW & 0.001 & 0.0096 & 0.1350 & 0.673 & 70 \\
-mnist & two-pass FIW & 0.01 & 0.0228 & 0.3959 & 0.336 & 7 \\
-mnist & two-pass FIW & 0.003 & 0.0118 & 0.1848 & 0.535 & 6 \\
-mnist & two-pass FIW & 0.001 & 0.0100 & 0.1474 & 0.669 & 5 \\
+mnist & FIW$_{\mathrm{OT}}$ & 0.01 & 0.0171 & 0.2449 & 0.442 & 70 \\
+mnist & FIW$_{\mathrm{OT}}$ & 0.003 & 0.0103 & 0.1414 & 0.575 & 70 \\
+mnist & FIW$_{\mathrm{OT}}$ & 0.001 & 0.0096 & 0.1350 & 0.673 & 70 \\
+mnist & FIW$_{\mathrm{F}}$ & 0.01 & 0.0228 & 0.3959 & 0.336 & 7 \\
+mnist & FIW$_{\mathrm{F}}$ & 0.003 & 0.0118 & 0.1848 & 0.535 & 6 \\
+mnist & FIW$_{\mathrm{F}}$ & 0.001 & 0.0100 & 0.1474 & 0.669 & 5 \\
 \bottomrule
 \end{tabular}

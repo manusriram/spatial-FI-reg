@@ -18,9 +18,9 @@ COL = {"fisher": "#1b4f9c", "charb3": "#c0392b", "charb10": "#e67e22", "charb30"
        "fiw0.1": "#27ae60", "fiw0.03": "#16a085", "fiw0.01": "#8e44ad", "ot": "#555555",
        "fiw_oracle": "#27ae60", "fiw_2pass": "#8e44ad"}
 LAB = {"fisher": r"Fisher", "charb3": r"Charbonnier $\kappa=3$", "charb10": r"Charbonnier $\kappa=10$",
-       "charb30": r"Charbonnier $\kappa=30$", "fiw0.1": r"oracle FIW $\varepsilon=0.1$",
-       "fiw0.03": r"oracle FIW $\varepsilon=0.03$", "fiw0.01": r"oracle FIW $\varepsilon=0.01$",
-       "ot": r"exact OT ($\beta=0$)", "fiw_oracle": r"oracle FIW", "fiw_2pass": r"two-pass FIW"}
+       "charb30": r"Charbonnier $\kappa=30$", "fiw0.1": r"FIW$_{\mathrm{OT}}$, $\varepsilon=0.1$",
+       "fiw0.03": r"FIW$_{\mathrm{OT}}$, $\varepsilon=0.03$", "fiw0.01": r"FIW$_{\mathrm{OT}}$, $\varepsilon=0.01$",
+       "ot": r"exact OT ($\beta=0$)", "fiw_oracle": r"FIW$_{\mathrm{OT}}$", "fiw_2pass": r"FIW$_{\mathrm{F}}$"}
 
 
 def load(p):
@@ -106,7 +106,7 @@ def fig_scaling():
         F = {r["beta"]: r["bias"] for r in data["fisher"]["records"]}
         W = {r["beta"]: r["bias"] for r in data["fiw0.01"]["records"]}
         lines = ["\\begin{tabular}{rrrr}", "\\toprule",
-                 "$\\beta$ & Fisher at $\\beta/10$ & oracle FIW, $\\varepsilon=0.01$ & Fisher at $\\beta$ \\\\", "\\midrule"]
+                 "$\\beta$ & Fisher at $\\beta/10$ & FIW$_{\\mathrm{OT}}$, $\\varepsilon=0.01$ & Fisher at $\\beta$ \\\\", "\\midrule"]
         for b in sorted(W, reverse=True):
             lo = min(F, key=lambda x: abs(np.log(x / (b / 10))))
             if abs(np.log(lo / (b / 10))) < 1e-6 and b in F:
@@ -184,7 +184,10 @@ def fig_hq():
     plt.close(fig)
     with open(TAB / "tab_hq.tex", "w") as f:
         f.write("\\begin{tabular}{lcrrrrrr}\n\\toprule\n")
-        f.write("profile & convex & $J_h$ (smooth start) & $J_h$ (sharp start) & $\\|\\Delta\\rho_{1/2}\\|_{L^1}$ & $\\max(J_h-\\mathrm{chord})$ & $\\Delta J$ uncorr. & $\\|\\Delta\\rho_{1/2}\\|_{L^1}$ uncorr. \\\\\n\\midrule\n")
+        f.write("profile & $f_h$ convex & \\multicolumn{2}{c}{$J_h$ at the limit} & $\\|\\Delta\\rho_{1/2}\\|_{L^1}$ & "
+                "$\\max(J_h-\\mathrm{chord})$ & \\multicolumn{2}{c}{without $\\ell_w$} \\\\\n"
+                "\\cmidrule(lr){3-4}\\cmidrule(lr){7-8}\n"
+                " & & smooth start & sharp start & & & $\\Delta J_h$ & $\\|\\Delta\\rho_{1/2}\\|_{L^1}$ \\\\\n\\midrule\n")
         for n in names:
             if n not in recs:
                 continue

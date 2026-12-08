@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Paper sources stay private. Only the generated figures and tables are tracked.
+paper/*
+!paper/figures/
+!paper/tables/
